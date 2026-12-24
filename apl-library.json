@@ -1,0 +1,20 @@
+{
+  "name": "aew",
+  "package": "aew",
+  "version": "1.0.0",
+  "title": "مكتبة aew للغة APL",
+  "description": "مكتبة aew للغة APL. كلمات عربية للغة APL تلف حزمة aew.",
+  "entry": "aew_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aew"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aew"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aew"
+}
